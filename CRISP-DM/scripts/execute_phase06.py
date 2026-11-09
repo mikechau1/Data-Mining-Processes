@@ -1,0 +1,24 @@
+"""Execute deployment notebook in a fresh local Jupyter kernel."""
+import json
+import platform
+import sys
+from datetime import datetime,timezone
+from pathlib import Path
+import nbformat
+from nbclient import NotebookClient
+
+root=Path(__file__).resolve().parents[1]
+path=root/'notebooks/06_deployment.ipynb'
+notebook=nbformat.read(path,as_version=4)
+nbformat.validate(notebook)
+NotebookClient(notebook,timeout=300,kernel_name='python3',resources={'metadata':{'path':str(root.parent)}}).execute()
+nbformat.validate(notebook)
+cells=[c for c in notebook.cells if c.cell_type=='code']
+assert all(c.execution_count is not None for c in cells)
+assert not any(o.output_type=='error' for c in cells for o in c.outputs)
+nbformat.write(notebook,path)
+evidence=dict(timestamp_utc=datetime.now(timezone.utc).isoformat(),python=sys.version,platform=platform.platform(),
+              executed_code_cells=len(cells),errors=0,environment='Fresh local Jupyter kernel; not Google Colab',
+              student_verification='pending',external_claude_gpt5_critique='pending',public_hosting='not configured')
+(root/'artifacts/phase06/notebook_execution.json').write_text(json.dumps(evidence,indent=2)+'\n',encoding='utf-8')
+print(json.dumps(evidence,indent=2))

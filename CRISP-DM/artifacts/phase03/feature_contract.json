@@ -1,0 +1,55 @@
+{
+  "feature_columns": [
+    "win_rate_diff_5",
+    "points_for_diff_5",
+    "points_against_diff_5",
+    "margin_diff_5",
+    "win_rate_diff_10",
+    "points_for_diff_10",
+    "points_against_diff_10",
+    "margin_diff_10",
+    "season_win_rate_diff",
+    "home_history_count_10",
+    "home_no_history",
+    "home_rest_days_capped14",
+    "home_back_to_back",
+    "home_history_gap_count",
+    "away_history_count_10",
+    "away_no_history",
+    "away_rest_days_capped14",
+    "away_back_to_back",
+    "away_history_gap_count"
+  ],
+  "metadata_columns": [
+    "game_id",
+    "date",
+    "season",
+    "home_team_id",
+    "away_team_id",
+    "target",
+    "home_source_max_date",
+    "home_schedule_max_date",
+    "away_source_max_date",
+    "away_schedule_max_date"
+  ],
+  "windows": [
+    5,
+    10
+  ],
+  "seasonal_history_reset": true,
+  "rest_cap": 14,
+  "rest_definition": "Full days between scheduled games: calendar difference minus 1; unknown at season start.",
+  "partition_rows": {
+    "train": 20457,
+    "validation": 1051,
+    "test": 1230
+  },
+  "partition_manifest_sha256": {
+    "train": "7b13e7a701cabfb29333488b8949b1a366719a584baf4c766d532b2b2939aade",
+    "validation": "4affa03cb5a20ea2ddf18b6daa953e15bbc59b2a2801a0ce0e10a3f04e8dfdef",
+    "test": "27537a214b3e4fc4d0525c3d4e671525c4b0956dcafb631effde55288d56bd4a"
+  },
+  "games_sha256": "f3e5a0d6f2cb14d6e45aad85de7d346f90d53407e64d573a975bb0de478aa14a",
+  "update_policy": "Update histories after every date; prior held-out-date outcomes may update state, no model refitting.",
+  "preprocessing": "No learned imputation, scaling or feature selection fitted. Missing numeric values deferred to fold-local Phase 4 pipeline."
+}

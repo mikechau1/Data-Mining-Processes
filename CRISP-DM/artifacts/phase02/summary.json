@@ -1,0 +1,49 @@
+{
+  "source": "https://www.kaggle.com/datasets/nathanlauga/nba-games",
+  "archive_sha256": "74ac1f3f94b236b3f0e2c3ec212c273f38e0296ea27ec15e358e27e22779c2b3",
+  "raw_games": 26651,
+  "unique_game_ids": 26622,
+  "duplicate_groups": 29,
+  "missing_score_rows": 99,
+  "game_prefix_counts": {
+    "002": 23273,
+    "001": 1774,
+    "004": 1591,
+    "005": 13
+  },
+  "integrity_checks": {
+    "invalid_labels": 0,
+    "score_label_errors": 0,
+    "same_team_games": 0,
+    "redundant_team_id_errors": 0
+  },
+  "exclusions": {
+    "partial_2022_season": 477,
+    "non_regular_season": 3378,
+    "conflicting_duplicate_rows_quarantined": 58
+  },
+  "eligible_games": 22738,
+  "partitions": {
+    "train": {
+      "rows": 20457,
+      "first_date": "2003-10-28",
+      "last_date": "2020-08-14"
+    },
+    "validation": {
+      "rows": 1051,
+      "first_date": "2020-12-22",
+      "last_date": "2021-05-16"
+    },
+    "test": {
+      "rows": 1230,
+      "first_date": "2021-10-19",
+      "last_date": "2022-04-10"
+    }
+  },
+  "training_target": {
+    "rows": 20457,
+    "home_wins": 12124,
+    "home_win_rate": 0.5926577699564941
+  },
+  "heldout_policy": "Only structural integrity/coverage audited; held-out target rates, plots and performance not reported."
+}

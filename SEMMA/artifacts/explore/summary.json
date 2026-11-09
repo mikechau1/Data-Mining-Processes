@@ -1,0 +1,44 @@
+{
+  "training_rows": 263484,
+  "training_pit_rows": 52429,
+  "training_pit_rate": 0.19898361949871718,
+  "training_nonpit_rate": 0.8010163805012829,
+  "predictor_count": 14,
+  "missing_values": 0,
+  "all_numeric_predictors_finite": true,
+  "categorical_cardinality": {
+    "Driver": 851,
+    "Compound": 5,
+    "Race": 26,
+    "Year": 4
+  },
+  "years": [
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "range_flags": {
+    "nonpositive_lap_number": 0,
+    "negative_tyre_life": 0,
+    "position_outside_1_to_22": 0,
+    "nonpositive_lap_time": 0,
+    "race_progress_outside_0_to_1": 0,
+    "stint_less_than_one": 0,
+    "nonbinary_pitstop": 0
+  },
+  "maximum_distinct_drivers_in_race_year": 774,
+  "repeated_driver_race_year_lap_groups": 0,
+  "rows_in_repeated_grain_groups": 0,
+  "strongest_absolute_numeric_correlations": {
+    "TyreLife": 0.27209308319922704,
+    "LapNumber": 0.2660061788216925,
+    "Stint": 0.19731455015169858,
+    "RaceProgress": 0.18432679921463588,
+    "Cumulative_Degradation": 0.16957296171029768
+  },
+  "availability": "PitStop and ambiguous derived-field timing need explicit review; association is not proof of availability.",
+  "scope": "Only frozen training rows opened. Validation, labeled assessment and competition scoring files are not loaded by this script.",
+  "training_sha256": "9f473509b012c92dd867e69141c33f3355396efc7225f72f5afbc63a42c45729",
+  "sampling_contract_sha256": "133c3a191f8e64d96e9822f2f3466f9d355f4ac9ca5319976870ce2dc4dfab79"
+}

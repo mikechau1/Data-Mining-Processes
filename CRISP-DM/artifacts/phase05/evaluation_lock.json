@@ -1,0 +1,18 @@
+{
+  "first_opened_utc": "2026-11-09T22:13:19.340200+00:00",
+  "identity": {
+    "frozen_selection_sha256": "028c6d4b820e922b2c5fa0a68b4d78a0266443b637d775bcc39026e8e4925d89",
+    "model_sha256": "cf5655a8abc1f2f436b53102939730fe3205416214878a61ea235f68d3bae00f",
+    "test_features_sha256": "15c6ed617e8f467aff4483f79c57d334413ffd3740122079905254d9359ac026",
+    "test_manifest_sha256": "27537a214b3e4fc4d0525c3d4e671525c4b0956dcafb631effde55288d56bd4a",
+    "protocol": {
+      "metric": "log_loss",
+      "minimum_relative_reduction": 0.02,
+      "uncertainty": "Paired bootstrap of ISO calendar-week clusters, 2000 draws, seed 42; percentile 95% interval for baseline loss minus model loss.",
+      "interpretation": "Interval crossing zero is inconclusive. Week clusters do not eliminate longer-range team dependence.",
+      "calibration": "10 equal-width bins; no model recalibration from test results.",
+      "slices": "Calendar month and team, with counts; descriptive, no model retuning.",
+      "history": "Daily replay with strictly earlier-date outcomes, frozen fitted parameters."
+    }
+  }
+}

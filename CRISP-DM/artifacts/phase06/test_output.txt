@@ -1,0 +1,10 @@
+test_all_supported_predictions_match_locked_evaluation (__main__.DeploymentTests.test_all_supported_predictions_match_locked_evaluation) ... ok
+test_invalid_and_unsupported_inputs (__main__.DeploymentTests.test_invalid_and_unsupported_inputs) ... ok
+test_streamlit_date_matchup_and_result_reveal (__main__.DeploymentTests.test_streamlit_date_matchup_and_result_reveal) ... 2026-11-09 14:22:09.815 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_tampered_model_is_rejected_before_loading (__main__.DeploymentTests.test_tampered_model_is_rejected_before_loading) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.468s
+
+OK

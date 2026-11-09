@@ -1,0 +1,15 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.venv-win/
+.env
+kaggle.json
+**/data/raw/*
+!**/data/raw/README.md
+*.zip
+**/data/processed/*
+!**/data/processed/README.md
+**/artifacts/phase06/requests.jsonl
+**/artifacts/runtime/kernel/
+**/publication/
+.github-upload/

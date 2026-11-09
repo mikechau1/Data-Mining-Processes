@@ -1,0 +1,10 @@
+{
+  "frozen_model_and_evaluation_hashes": "unchanged",
+  "python_sources": "syntax valid",
+  "notebook_builders_checked": 6,
+  "saved_notebooks": "schema valid; outputs retained",
+  "markdown_links": "all local targets exist",
+  "behavioral_tests": "passed",
+  "model_retrained": false,
+  "final_test_reselected": false
+}

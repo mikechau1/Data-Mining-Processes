@@ -1,0 +1,11 @@
+{
+  "timestamp_utc": "2026-11-09T22:58:44.801154+00:00",
+  "executed_code_cells": 5,
+  "errors": 0,
+  "data": "Actual uploaded F1 competition snapshot, training only",
+  "environment": "Fresh local Jupyter kernel; not Google Colab",
+  "assessment_target_exploration": false,
+  "models_fitted": false,
+  "student_verification": "pending",
+  "external_critic": "pending"
+}

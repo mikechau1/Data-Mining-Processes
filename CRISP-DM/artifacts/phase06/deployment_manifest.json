@@ -1,0 +1,10 @@
+{
+  "deployment/score.py": "5ee23ec1f6066a0134eac50d8a8f428748bfed157526f5b8feb81031008db9f6",
+  "deployment/app.py": "c41f90309c2193578b1af1f7492a08e7c5a8013b036fa9ba8c7487f6d4e47460",
+  "tests/test_deployment.py": "edf16671e031af24f80bc31cdffb2e050baca084b7a397822d7f4c8c249fe2ce",
+  "deployment/requirements.txt": "86595a93d4897588f7d9a297fe7d7c2c0642e8698406cd89b0d42dc331e69bc8",
+  "models/frozen_model.joblib": "cf5655a8abc1f2f436b53102939730fe3205416214878a61ea235f68d3bae00f",
+  "artifacts/phase03/feature_contract.json": "2dff9bcfb73b81b1b33a04f989f61455d68e0cb58d7d438299b37d0d134a7a4c",
+  "artifacts/phase04/frozen_selection.json": "028c6d4b820e922b2c5fa0a68b4d78a0266443b637d775bcc39026e8e4925d89",
+  "artifacts/phase05/evaluation_lock.json": "d6142bd71bfd9bebdb30a0b0d8c648d5a200169f8f597edb25d472b81124da2a"
+}

@@ -1,0 +1,14 @@
+{
+  "raw_rows": 24691,
+  "missing_identity_rows_removed": 67,
+  "outside_1980_2017_rows_removed": 5697,
+  "exact_duplicate_rows_removed": 0,
+  "identity_or_aggregate_quarantine_rows": 56,
+  "reconciled_player_seasons": 15496,
+  "overlapping_stint_rows_removed": 3375,
+  "invalid_numeric_player_seasons_removed": 0,
+  "participation_player_seasons_removed": 4167,
+  "eligible_player_seasons": 11329,
+  "minimum_minutes": 500,
+  "minimum_games": 20
+}

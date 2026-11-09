@@ -1,0 +1,35 @@
+{
+  "player_seasons": 11329,
+  "distinct_display_names": 1914,
+  "selected_k": 3,
+  "silhouette": 0.20886641909383397,
+  "group_sizes": {
+    "0": 4506,
+    "1": 3625,
+    "2": 3198
+  },
+  "median_grouped_refit_ari": 0.9657730943984019,
+  "minimum_grouped_refit_ari": 0.9406881679206218,
+  "near_boundary_fraction": 0.11360225968752759,
+  "boundary_definition": "relative distance margin below 0.10; descriptive diagnostic, not a probability",
+  "participation_sensitivity": [
+    {
+      "minimum_minutes": 250,
+      "player_seasons": 12681,
+      "common_player_seasons": 11329,
+      "adjusted_rand": 0.9764964253082606
+    },
+    {
+      "minimum_minutes": 1000,
+      "player_seasons": 8853,
+      "common_player_seasons": 8853,
+      "adjusted_rand": 0.9301267595002007
+    }
+  ],
+  "pca_two_component_variance": 0.6242010702777834,
+  "model_sha256": "f74cda58364e825d23e11a96095fa388ee71f6309eda608091d71fcc854a7711",
+  "claims": "Exploratory statistical groups, not validated ground-truth basketball roles.",
+  "external_review": "pending",
+  "student_verification": "pending",
+  "clean_colab": "pending"
+}

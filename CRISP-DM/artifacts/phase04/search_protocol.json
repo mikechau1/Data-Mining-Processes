@@ -1,0 +1,74 @@
+{
+  "seed": 42,
+  "folds": [
+    2017,
+    2018,
+    2019
+  ],
+  "candidates": [
+    {
+      "name": "historical_frequency",
+      "family": "baseline"
+    },
+    {
+      "name": "logistic_C0.01",
+      "family": "logistic",
+      "C": 0.01
+    },
+    {
+      "name": "logistic_C0.1",
+      "family": "logistic",
+      "C": 0.1
+    },
+    {
+      "name": "logistic_C1.0",
+      "family": "logistic",
+      "C": 1.0
+    },
+    {
+      "name": "hist_leaves7",
+      "family": "hist",
+      "max_leaf_nodes": 7,
+      "l2_regularization": 10.0,
+      "max_iter": 150,
+      "learning_rate": 0.05
+    },
+    {
+      "name": "hist_leaves15",
+      "family": "hist",
+      "max_leaf_nodes": 15,
+      "l2_regularization": 10.0,
+      "max_iter": 150,
+      "learning_rate": 0.05
+    }
+  ],
+  "feature_columns": [
+    "win_rate_diff_5",
+    "points_for_diff_5",
+    "points_against_diff_5",
+    "margin_diff_5",
+    "win_rate_diff_10",
+    "points_for_diff_10",
+    "points_against_diff_10",
+    "margin_diff_10",
+    "season_win_rate_diff",
+    "home_history_count_10",
+    "home_no_history",
+    "home_rest_days_capped14",
+    "home_back_to_back",
+    "home_history_gap_count",
+    "away_history_count_10",
+    "away_no_history",
+    "away_rest_days_capped14",
+    "away_back_to_back",
+    "away_history_gap_count"
+  ],
+  "metric": "log_loss",
+  "threshold": 0.5,
+  "tuning": "Pooled per-game log loss over three expanding season folds; exact ties by candidate name.",
+  "family_selection": "Best configuration per family from CV, then smallest separate validation log loss; exact ties by name.",
+  "calibration": "No post-hoc calibration fitted or tuned.",
+  "early_stopping": false,
+  "final_test_loaded": false,
+  "contract_sha256": "2dff9bcfb73b81b1b33a04f989f61455d68e0cb58d7d438299b37d0d134a7a4c"
+}

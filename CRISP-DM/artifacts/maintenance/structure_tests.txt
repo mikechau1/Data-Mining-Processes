@@ -1,0 +1,20 @@
+test_all_supported_predictions_match_locked_evaluation (test_deployment.DeploymentTests.test_all_supported_predictions_match_locked_evaluation) ... ok
+test_invalid_and_unsupported_inputs (test_deployment.DeploymentTests.test_invalid_and_unsupported_inputs) ... ok
+test_streamlit_date_matchup_and_result_reveal (test_deployment.DeploymentTests.test_streamlit_date_matchup_and_result_reveal) ... 2026-11-09 14:40:51.361 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_tampered_model_is_rejected_before_loading (test_deployment.DeploymentTests.test_tampered_model_is_rejected_before_loading) ... ok
+test_bins_include_endpoints_and_empty_bins (test_evaluate_model.EvaluationTests.test_bins_include_endpoints_and_empty_bins) ... ok
+test_loss_orientation (test_evaluate_model.EvaluationTests.test_loss_orientation) ... ok
+test_week_clusters_resample_whole_groups_and_weight_games (test_evaluate_model.EvaluationTests.test_week_clusters_resample_whole_groups_and_weight_games) ... ok
+test_final_test_reader_is_rejected (test_model_data.ModelingTests.test_final_test_reader_is_rejected) ... ok
+test_metric_arithmetic (test_model_data.ModelingTests.test_metric_arithmetic) ... ok
+test_preprocessing_does_not_learn_from_prediction_rows (test_model_data.ModelingTests.test_preprocessing_does_not_learn_from_prediction_rows) ... ok
+test_current_and_future_results_cannot_change_current_features (test_prepare_data.HistoryTests.test_current_and_future_results_cannot_change_current_features) ... ok
+test_hand_computed_history_and_season_reset (test_prepare_data.HistoryTests.test_hand_computed_history_and_season_reset) ... ok
+test_quarantine_gap_keeps_schedule_rest (test_prepare_data.HistoryTests.test_quarantine_gap_keeps_schedule_rest) ... ok
+test_same_day_order_has_no_effect (test_prepare_data.HistoryTests.test_same_day_order_has_no_effect) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.625s
+
+OK

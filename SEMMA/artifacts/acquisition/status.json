@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-09",
+  "selected_source": "https://www.kaggle.com/competitions/playground-series-s6e5/data",
+  "download_endpoint": "https://www.kaggle.com/api/v1/competitions/data/download-all/playground-series-s6e5",
+  "http_status": 401,
+  "response_message": "Unauthenticated",
+  "official_csv_files_acquired": true,
+  "next_step": "Actual Sample freeze complete; training-only Explore performed. Continue to Modify availability contract.",
+  "substitute_data_used_for_analysis": false,
+  "acquisition_method": "User-uploaded selected competition CSVs; structural validation passed and fingerprints saved."
+}

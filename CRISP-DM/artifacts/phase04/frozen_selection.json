@@ -1,0 +1,67 @@
+{
+  "selected_spec": {
+    "name": "hist_leaves7",
+    "family": "hist",
+    "max_leaf_nodes": 7,
+    "l2_regularization": 10.0,
+    "max_iter": 150,
+    "learning_rate": 0.05
+  },
+  "validation_selection": {
+    "candidate": "hist_leaves7",
+    "family": "hist",
+    "rows": 1051,
+    "log_loss": 0.6511602592042101,
+    "brier": 0.22970429017637342,
+    "auc": 0.6719808877703615,
+    "accuracy": 0.6165556612749762
+  },
+  "feature_columns": [
+    "win_rate_diff_5",
+    "points_for_diff_5",
+    "points_against_diff_5",
+    "margin_diff_5",
+    "win_rate_diff_10",
+    "points_for_diff_10",
+    "points_against_diff_10",
+    "margin_diff_10",
+    "season_win_rate_diff",
+    "home_history_count_10",
+    "home_no_history",
+    "home_rest_days_capped14",
+    "home_back_to_back",
+    "home_history_gap_count",
+    "away_history_count_10",
+    "away_no_history",
+    "away_rest_days_capped14",
+    "away_back_to_back",
+    "away_history_gap_count"
+  ],
+  "refit_rows": 21508,
+  "refit_end": "2021-05-16",
+  "baseline_probability_for_test": 0.5901989957225219,
+  "threshold": 0.5,
+  "model_sha256": "cf5655a8abc1f2f436b53102939730fe3205416214878a61ea235f68d3bae00f",
+  "validation_candidate_sha256": "3c2e94a20a1ed2b84b5640842177b34a25f154d3d0d54906afa143eca63064c1",
+  "contract_sha256": "2dff9bcfb73b81b1b33a04f989f61455d68e0cb58d7d438299b37d0d134a7a4c",
+  "input_sha256": {
+    "train": "ed528878bf5b4c72cb437a32877df07c61e845a072fb182cf3a420f47956f6e3",
+    "validation": "0878c14920b7c4a743e8228477d2067f1e62ac13d1ded6eed201aa5ca82ca1ea"
+  },
+  "versions": {
+    "python": "3.14.7",
+    "sklearn": "1.9.1",
+    "numpy": "2.5.4",
+    "joblib": "1.6.0"
+  },
+  "final_test_loaded": false,
+  "phase05_protocol": {
+    "metric": "log_loss",
+    "minimum_relative_reduction": 0.02,
+    "uncertainty": "Paired bootstrap of ISO calendar-week clusters, 2000 draws, seed 42; percentile 95% interval for baseline loss minus model loss.",
+    "interpretation": "Interval crossing zero is inconclusive. Week clusters do not eliminate longer-range team dependence.",
+    "calibration": "10 equal-width bins; no model recalibration from test results.",
+    "slices": "Calendar month and team, with counts; descriptive, no model retuning.",
+    "history": "Daily replay with strictly earlier-date outcomes, frozen fitted parameters."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "timestamp_utc": "2026-11-09T22:55:41.923377+00:00",
+  "source_url": "https://www.kaggle.com/datasets/drgilermo/nba-players-stats",
+  "download_url": "https://www.kaggle.com/api/v1/datasets/download/drgilermo/nba-players-stats",
+  "zip_sha256": "04876c15d43bf65734e60321207d9d5567c091e6cd37a4bbfe719945cca6e7e4",
+  "raw_season_rows": 24691,
+  "valid_season_rows": 24624,
+  "separator_or_missing_identity_rows": 67,
+  "season_min": 1950,
+  "season_max": 2017,
+  "distinct_display_names": 3919,
+  "repeated_player_season_groups": 2112,
+  "multiple_age_groups": 27,
+  "tot_rows": 2123,
+  "empty_columns": [
+    "blanl",
+    "blank2"
+  ],
+  "python": "3.14.7",
+  "packages": {
+    "pandas": "3.1.1",
+    "numpy": "2.5.4",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "joblib": "1.6.0"
+  },
+  "license_status": "Not independently verified; raw data stays local.",
+  "identity_limit": "Display names are not globally unique career identifiers."
+}

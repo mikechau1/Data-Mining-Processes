@@ -1,0 +1,17 @@
+
+test_assignments_reproduce_saved_clustering (test_explorer.ExplorerTests.test_assignments_reproduce_saved_clustering) ... ok
+test_similarity_excludes_same_name_and_orders_distances (test_explorer.ExplorerTests.test_similarity_excludes_same_name_and_orders_distances) ... ok
+test_streamlit_player_and_season_selection (test_explorer.ExplorerTests.test_streamlit_player_and_season_selection) ... 2026-11-09 14:56:17.768 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_unsupported_player_season_and_limits (test_explorer.ExplorerTests.test_unsupported_player_season_and_limits) ... ok
+test_conflicting_ages_and_inconsistent_aggregates_are_quarantined (test_preparation.PreparationTests.test_conflicting_ages_and_inconsistent_aggregates_are_quarantined) ... ok
+test_contract_reproduces_features_and_ignores_position (test_preparation.PreparationTests.test_contract_reproduces_features_and_ignores_position) ... ok
+test_selection_prefers_simpler_eligible_k (test_preparation.PreparationTests.test_selection_prefers_simpler_eligible_k) ... ok
+test_threshold_boundaries_and_negative_totals (test_preparation.PreparationTests.test_threshold_boundaries_and_negative_totals) ... ok
+test_trade_aggregate_is_used_once (test_preparation.PreparationTests.test_trade_aggregate_is_used_once) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.117s
+
+OK
+

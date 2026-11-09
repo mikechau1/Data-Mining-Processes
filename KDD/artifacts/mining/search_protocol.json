@@ -1,0 +1,19 @@
+{
+  "seed": 42,
+  "k_candidates": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "silhouette_sample_size": 2000,
+  "kmeans_n_init": 20,
+  "gmm_n_init": 3,
+  "gmm_covariance": "diag",
+  "selection": "KMeans only: minimum group fraction 2%; smallest k within 0.01 of maximum silhouette.",
+  "alternative": "Diagonal Gaussian mixture is a sensitivity comparison; BIC is comparable only among GMM fits.",
+  "stability": "10 refits on 80% of display-name groups; ARI on omitted-name player-seasons.",
+  "limitation": "Exploratory full-cohort discovery, without an untouched predictive test set."
+}

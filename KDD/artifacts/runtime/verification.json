@@ -1,0 +1,18 @@
+{
+  "timestamp_utc": "2026-11-09T22:57:40.691412+00:00",
+  "notebook_code_cells": 7,
+  "notebook_errors": 0,
+  "behavioral_tests_passed": 9,
+  "source_syntax": "valid",
+  "notebook_schema": "valid",
+  "local_markdown_links": "valid",
+  "model_hash": "matches saved summary",
+  "http_health": 200,
+  "http_root": 200,
+  "temporary_server": "stopped",
+  "browser_visual_check": "pending; AppTest is automated interface verification",
+  "clean_colab": "pending",
+  "student_verification": "pending",
+  "external_review": "pending",
+  "public_hosting": "not performed"
+}
