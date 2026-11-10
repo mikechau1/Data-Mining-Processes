@@ -1,6 +1,6 @@
 # KDD: NBA player archetype discovery
 
-Discover historical statistical styles in the [NBA Players stats since 1950 dataset](https://www.kaggle.com/datasets/drgilermo/nba-players-stats). Start with the [case-study report](reports/final_report.md) and [self-contained notebook](notebooks/nba_player_archetypes_kdd.ipynb).
+Discover historical statistical styles in the [NBA Players stats since 1950 dataset](https://www.kaggle.com/datasets/drgilermo/nba-players-stats). Start with the [case-study report](reports/final_report.md) and the single [video walkthrough notebook](notebooks/video_walkthrough.ipynb), which adds presenter cues to the complete KDD notebook.
 
 ## Five KDD stages
 
@@ -34,4 +34,4 @@ Upload the notebook to Colab and run all cells. It embeds the Python source, acq
 
 `src/` contains the analysis and explorer service; `scripts/` contains acquisition/notebook helpers; `tests/` contains behavioral tests. `artifacts/selection/`, `artifacts/preparation/` and `artifacts/mining/` hold measured diagnostics. `models/` stores the fitted bundle; `figures/` holds the centroid/PCA figure. Raw/processed data stays local and excluded from Git.
 
-Review the submission checklist (publication materials are kept locally and excluded from this repository). Student verification, clean Colab, actual external critiques/revisions, licensing, browser/human usability and public publications require separate evidence.
+Review the [submission checklist](publication/submission_checklist.md). Student verification, clean Colab, actual external critiques/revisions, licensing, browser/human usability and public publications require separate evidence.

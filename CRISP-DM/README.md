@@ -1,8 +1,8 @@
 # NBA game winner prediction ? CRISP-DM
 
-A historical matchup study using [Nathan Lauga's NBA Games dataset](https://www.kaggle.com/datasets/nathanlauga/nba-games). Start with the [final report](reports/final_report.md), or open the [local app](http://127.0.0.1:8501) while its server is running.
+A historical matchup study using [Nathan Lauga's NBA Games dataset](https://www.kaggle.com/datasets/nathanlauga/nba-games). Start with the [final report](reports/final_report.md), or use the single [video walkthrough notebook](notebooks/video_walkthrough.ipynb) to present all six phases in sequence. The [local app](http://127.0.0.1:8501) is available while its server is running.
 
-Six phase drafts and implementation artifacts are prepared. Local analysis, evaluation and deployment checks passed. Student verification, clean Colab runs, genuine external critique/revisions and publications remain pending; see the submission checklist (publication materials are kept locally and excluded from this repository).
+Six phase drafts and implementation artifacts are prepared. Local analysis, evaluation and deployment checks passed. Student verification, clean Colab runs, genuine external critique/revisions and publications remain pending; see the [submission checklist](publication/submission_checklist.md).
 
 ## Folder guide
 
