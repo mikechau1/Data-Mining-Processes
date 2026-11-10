@@ -23,5 +23,3 @@ Each methodology folder contains its phase or stage reports, notebook(s), analys
 - [CRISP-DM: NBA game winner prediction](CRISP-DM/README.md) — locally executed notebooks, audit artifacts, fitted pipelines, locked evaluation and historical scoring demonstration are in the project folder.
 - [SEMMA: F1 next-lap pit prediction](SEMMA/README.md) — five stages, final notebooks, locked assessment and local scoring demo completed on the uploaded synthetic competition data. Independent Claude/GPT-5 critiques, student review and clean Colab execution remain pending.
 - [KDD: NBA player archetype discovery](KDD/README.md) — five-stage workflow, source audit, evaluated clustering, historical explorer and delivery drafts prepared. Student verification and clean Colab execution remain to be documented.
-
-Raw and processed data stay excluded from Git pending redistribution checks. Each project's checklist records its delivery evidence; the student's latest completion status takes precedence over older saved status notes.
