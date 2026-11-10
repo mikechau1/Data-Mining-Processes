@@ -16,6 +16,7 @@ Independent Claude/GPT-5 critiques and revisions, student manual verification, c
 - [Executed notebooks](notebooks/)
 - [Local scoring app and batch scorer](deployment/README.md)
 - [Project plan](reports/project_plan.md)
+- [Single video walkthrough notebook](notebooks/video_walkthrough.ipynb) — all five SEMMA stages plus the scoring demo, with presenter cues.
 
 ## Uploaded source files
 

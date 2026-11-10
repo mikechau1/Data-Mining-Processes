@@ -1,0 +1,32 @@
+{
+  "status": "built_and_schema_validated_not_end_to_end_executed",
+  "projects": [
+    {
+      "methodology": "CRISP-DM",
+      "output": "CRISP-DM/notebooks/video_walkthrough.ipynb",
+      "source_notebooks": 6,
+      "cells": 87,
+      "code_cells": 28,
+      "code_outputs_preserved": 62,
+      "presenter_cues": 6
+    },
+    {
+      "methodology": "SEMMA",
+      "output": "SEMMA/notebooks/video_walkthrough.ipynb",
+      "source_notebooks": 6,
+      "cells": 48,
+      "code_cells": 17,
+      "code_outputs_preserved": 32,
+      "presenter_cues": 6
+    },
+    {
+      "methodology": "KDD",
+      "output": "KDD/notebooks/video_walkthrough.ipynb",
+      "source_notebooks": 1,
+      "cells": 27,
+      "code_cells": 7,
+      "code_outputs_preserved": 8,
+      "presenter_cues": 5
+    }
+  ]
+}
