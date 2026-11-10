@@ -8,8 +8,6 @@ Three separate projects for CMPE255, each demonstrating an end-to-end data scien
 | SEMMA | [F1 next-lap pit prediction](SEMMA/README.md) | [Article draft](SEMMA/publication/medium_article.md) | Not published yet · [video script](SEMMA/publication/video_script.md) |
 | KDD | [NBA player archetype discovery](KDD/README.md) | [Article draft](KDD/publication/medium_article.md) | Not published yet · [video script](KDD/publication/video_script.md) |
 
-The Medium articles are local drafts, and no YouTube video URLs are recorded yet. Each project has one consolidated [CRISP-DM](CRISP-DM/notebooks/video_walkthrough.ipynb), [SEMMA](SEMMA/notebooks/video_walkthrough.ipynb), and [KDD](KDD/notebooks/video_walkthrough.ipynb) walkthrough notebook with presenter cues. Combined sequential execution is not claimed.
-
 ## Project status
 
 - [CRISP-DM: NBA game winner prediction](CRISP-DM/README.md) — locally executed notebooks, audit artifacts, fitted pipelines, locked evaluation and historical scoring demonstration are in the project folder.
