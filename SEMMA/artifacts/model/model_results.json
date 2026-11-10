@@ -1,0 +1,213 @@
+{
+  "selected_model": "hist_gradient_boosting",
+  "cv_summary": {
+    "hist_gradient_boosting": {
+      "roc_auc": {
+        "mean": 0.906647786448166,
+        "sd": 0.0010099183427817234
+      },
+      "average_precision": {
+        "mean": 0.698981903588957,
+        "sd": 0.004184076987722538
+      },
+      "log_loss": {
+        "mean": 0.29748898061954626,
+        "sd": 0.0012632471237289853
+      },
+      "brier": {
+        "mean": 0.09213357996993303,
+        "sd": 0.0004148847852841602
+      }
+    },
+    "logistic_regression": {
+      "roc_auc": {
+        "mean": 0.8327284690363594,
+        "sd": 0.0004189857978394325
+      },
+      "average_precision": {
+        "mean": 0.5367684639184441,
+        "sd": 0.0030512994489625836
+      },
+      "log_loss": {
+        "mean": 0.38214427726789024,
+        "sd": 0.0010394419322297334
+      },
+      "brier": {
+        "mean": 0.12106449052320127,
+        "sd": 0.00012090138926093005
+      }
+    },
+    "prior_baseline": {
+      "roc_auc": {
+        "mean": 0.5,
+        "sd": 0.0
+      },
+      "average_precision": {
+        "mean": 0.1989836194727018,
+        "sd": 4.748638659565245e-06
+      },
+      "log_loss": {
+        "mean": 0.49899018867389566,
+        "sd": 6.613272135562218e-06
+      },
+      "brier": {
+        "mean": 0.1593891386730363,
+        "sd": 2.8588482498613335e-06
+      }
+    }
+  },
+  "validation_metrics": [
+    {
+      "model": "hist_gradient_boosting",
+      "roc_auc": 0.9074999183063652,
+      "average_precision": 0.6991723807251006,
+      "log_loss": 0.2970813083004386,
+      "brier": 0.09224892448089539,
+      "accuracy_at_0_5": 0.8692330464088901,
+      "precision_at_0_5": 0.6998465541397024,
+      "recall_at_0_5": 0.6002517738612955,
+      "f1_at_0_5": 0.6462344062836901
+    },
+    {
+      "model": "logistic_regression",
+      "roc_auc": 0.8329538652879704,
+      "average_precision": 0.5385322248289381,
+      "log_loss": 0.381739443925868,
+      "brier": 0.12097516052328605,
+      "accuracy_at_0_5": 0.827207724188186,
+      "precision_at_0_5": 0.6288948666218337,
+      "recall_at_0_5": 0.3210688944838636,
+      "f1_at_0_5": 0.42510796272444884
+    },
+    {
+      "model": "prior_baseline",
+      "roc_auc": 0.5,
+      "average_precision": 0.19897982420184906,
+      "log_loss": 0.49898490309725513,
+      "brier": 0.15938685377685458,
+      "accuracy_at_0_5": 0.8010201757981509,
+      "precision_at_0_5": 0.0,
+      "recall_at_0_5": 0.0,
+      "f1_at_0_5": 0.0
+    }
+  ],
+  "lock": {
+    "status": "frozen_before_assessment",
+    "selected_model": "hist_gradient_boosting",
+    "selection_rule": "validation ROC-AUC; tie-break by validation average precision",
+    "selection_metrics": {
+      "model": "hist_gradient_boosting",
+      "roc_auc": 0.9074999183063652,
+      "average_precision": 0.6991723807251006,
+      "log_loss": 0.2970813083004386,
+      "brier": 0.09224892448089539,
+      "accuracy_at_0_5": 0.8692330464088901,
+      "precision_at_0_5": 0.6998465541397024,
+      "recall_at_0_5": 0.6002517738612955,
+      "f1_at_0_5": 0.6462344062836901
+    },
+    "validation_table": [
+      {
+        "model": "hist_gradient_boosting",
+        "roc_auc": 0.9074999183063652,
+        "average_precision": 0.6991723807251006,
+        "log_loss": 0.2970813083004386,
+        "brier": 0.09224892448089539,
+        "accuracy_at_0_5": 0.8692330464088901,
+        "precision_at_0_5": 0.6998465541397024,
+        "recall_at_0_5": 0.6002517738612955,
+        "f1_at_0_5": 0.6462344062836901
+      },
+      {
+        "model": "logistic_regression",
+        "roc_auc": 0.8329538652879704,
+        "average_precision": 0.5385322248289381,
+        "log_loss": 0.381739443925868,
+        "brier": 0.12097516052328605,
+        "accuracy_at_0_5": 0.827207724188186,
+        "precision_at_0_5": 0.6288948666218337,
+        "recall_at_0_5": 0.3210688944838636,
+        "f1_at_0_5": 0.42510796272444884
+      },
+      {
+        "model": "prior_baseline",
+        "roc_auc": 0.5,
+        "average_precision": 0.19897982420184906,
+        "log_loss": 0.49898490309725513,
+        "brier": 0.15938685377685458,
+        "accuracy_at_0_5": 0.8010201757981509,
+        "precision_at_0_5": 0.0,
+        "recall_at_0_5": 0.0,
+        "f1_at_0_5": 0.0
+      }
+    ],
+    "cv_summary": {
+      "hist_gradient_boosting": {
+        "roc_auc": {
+          "mean": 0.906647786448166,
+          "sd": 0.0010099183427817234
+        },
+        "average_precision": {
+          "mean": 0.698981903588957,
+          "sd": 0.004184076987722538
+        },
+        "log_loss": {
+          "mean": 0.29748898061954626,
+          "sd": 0.0012632471237289853
+        },
+        "brier": {
+          "mean": 0.09213357996993303,
+          "sd": 0.0004148847852841602
+        }
+      },
+      "logistic_regression": {
+        "roc_auc": {
+          "mean": 0.8327284690363594,
+          "sd": 0.0004189857978394325
+        },
+        "average_precision": {
+          "mean": 0.5367684639184441,
+          "sd": 0.0030512994489625836
+        },
+        "log_loss": {
+          "mean": 0.38214427726789024,
+          "sd": 0.0010394419322297334
+        },
+        "brier": {
+          "mean": 0.12106449052320127,
+          "sd": 0.00012090138926093005
+        }
+      },
+      "prior_baseline": {
+        "roc_auc": {
+          "mean": 0.5,
+          "sd": 0.0
+        },
+        "average_precision": {
+          "mean": 0.1989836194727018,
+          "sd": 4.748638659565245e-06
+        },
+        "log_loss": {
+          "mean": 0.49899018867389566,
+          "sd": 6.613272135562218e-06
+        },
+        "brier": {
+          "mean": 0.1593891386730363,
+          "sd": 2.8588482498613335e-06
+        }
+      }
+    },
+    "fit_rows_train_plus_validation": 351312,
+    "assessment_rows": 87828,
+    "model_sha256": "1f4c2f69eb03b5aedb1a327759d76bf5d938ad017ba21b0545753b87c0fa3e35",
+    "model_plan_sha256": "fb5dd4fcb3644a15d5166b41f3fb212bbacf782c9905d099e9e97053b692407c",
+    "feature_contract_sha256": "a24501a2a121c9c43264da95d6bb64b3cea9e4ace475e89544c7c10875ae8849",
+    "sampling_contract_sha256": "1195e6a8b4a03a05385b9454dcd26e0ab213cd12c4fee24cef49ab4048439765",
+    "assessment_label_metrics_opened": false,
+    "metric_targets": {
+      "constant_prior_roc_auc": 0.5,
+      "proposed_minimum_auc_gain": 0.05
+    },
+    "proposed_auc_target_met_on_validation": true
+  }
+}

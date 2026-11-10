@@ -1,0 +1,8 @@
+{
+  "status": "opened_once_and_scored",
+  "assessment_data_sha256": "8bf1879c99cc4eda43ce3cf37a0a0cdcf3cbb47775be20f700a03159923b7357",
+  "result_sha256": "f11b9ab33ac84d2dee2dac9436e7a1ca60daea1ace81f68156f20d8d45aa42e6",
+  "timestamp_utc": "2026-11-10T02:51:44.129342+00:00",
+  "model_lock_sha256": "44bc634e1f97e8ac068893e7259b21b9454abbed813b11f575648d3afd02b4c4",
+  "no_model_or_threshold_changes_after_open": true
+}

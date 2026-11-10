@@ -1,0 +1,62 @@
+{
+  "timestamp_utc": "2026-11-10T03:29:03.710412+00:00",
+  "checks": {
+    "source_hashes_match": true,
+    "sample_output_hashes_match": true,
+    "no_group_crosses_splits": true,
+    "all_rows_partitioned_once": true,
+    "feature_contract_locked": true,
+    "model_hash_locked": true,
+    "assessment_lock_hashes": true,
+    "assessment_data_hash_matches": true,
+    "assessment_metrics_recomputed": true,
+    "confusion_matrix_recomputed": true,
+    "bootstrap_replicates_complete": true,
+    "notebooks_executed_cleanly": true,
+    "article_matches_assessment": true,
+    "test_suite_passed": true,
+    "streamlit_app_interaction": true
+  },
+  "notebooks": {
+    "01_sample.ipynb": {
+      "code_cells": 4,
+      "executed": true,
+      "errors": 0
+    },
+    "02_explore.ipynb": {
+      "code_cells": 5,
+      "executed": true,
+      "errors": 0
+    },
+    "03_modify.ipynb": {
+      "code_cells": 2,
+      "executed": true,
+      "errors": 0
+    },
+    "04_model.ipynb": {
+      "code_cells": 2,
+      "executed": true,
+      "errors": 0
+    },
+    "05_assess.ipynb": {
+      "code_cells": 2,
+      "executed": true,
+      "errors": 0
+    },
+    "06_scoring_demo.ipynb": {
+      "code_cells": 2,
+      "executed": true,
+      "errors": 0
+    }
+  },
+  "test_output": "test_invalid_range_rejected (test_deployment.ScoringTests.test_invalid_range_rejected) ... ok\ntest_missing_feature_rejected (test_deployment.ScoringTests.test_missing_feature_rejected) ... ok\ntest_score_in_probability_range_and_reproducible (test_deployment.ScoringTests.test_score_in_probability_range_and_reproducible) ... ok\ntest_unrecognized_compound_rejected (test_deployment.ScoringTests.test_unrecognized_compound_rejected) ... ok\ntest_features_cannot_be_modified_after_model_selection (test_lock_protections.ExperimentLockTests.test_features_cannot_be_modified_after_model_selection) ... ok\ntest_model_cannot_be_refit_after_assessment (test_lock_protections.ExperimentLockTests.test_model_cannot_be_refit_after_assessment) ... ok\ntest_ids_and_labels_do_not_define_feature_groups (test_sample_data.SamplingTests.test_ids_and_labels_do_not_define_feature_groups) ... ok\ntest_missing_files_fail_without_fabricating_outputs (test_sample_data.SamplingTests.test_missing_files_fail_without_fabricating_outputs) ... ok\ntest_partitions_are_reproducible_complete_and_group_disjoint (test_sample_data.SamplingTests.test_partitions_are_reproducible_complete_and_group_disjoint) ... ok\ntest_reject_invalid_source_contracts (test_sample_data.SamplingTests.test_reject_invalid_source_contracts) ... ok\ntest_source_change_is_rejected_after_freeze (test_sample_data.SamplingTests.test_source_change_is_rejected_after_freeze) ... ok\n\n----------------------------------------------------------------------\nRan 11 tests in 0.231s\n\nOK\n",
+  "assessment_metrics_recomputed": {
+    "roc_auc": 0.9076559227293126,
+    "average_precision": 0.6960010225659544,
+    "log_loss": 0.29707230234962523,
+    "brier": 0.09228279824299562
+  },
+  "external_critique": "pending",
+  "student_manual_review": "pending",
+  "colab_execution": "pending"
+}

@@ -1,40 +1,35 @@
-# SEMMA project plan
+# SEMMA project plan — F1 next-lap pit prediction
 
-Created 2026-11-09. Owner/requestor: student. Deadline and paid-compute budget: not supplied. Status: user supplied source files; actual Sample partitions frozen and training-only Explore executed. Use the existing local Python environment for initial tests.
+Created 2026-11-09; updated after implementation. Dataset: Kaggle Playground Series S6E5, user-uploaded competition files. Source: `https://www.kaggle.com/competitions/playground-series-s6e5/data`.
 
-## Analysis question
+## Question
 
-How well can a probabilistic classifier rank next-lap pit likelihood for synthetic F1 competition rows, using defensible current-lap inputs and a protected labeled assessment set?
+How well can a probabilistic classifier rank next-lap pit likelihood for synthetic competition rows using a defensible current-lap feature set and a protected labeled assessment set?
 
-## Ordered work and dependencies
+## Phase status
 
-1. **Sample (4 hours):** acquire official train/test/submission files, fingerprint them, validate identity/schema/labels, inspect sampling assumptions and freeze labeled partitions. Initial unauthenticated access returned HTTP 401; subsequent user-uploaded CSVs validated, fingerprinted and partitioned.
-2. **Explore (4 hours):** training-only target balance, missingness, distributions, categorical cardinality, anomalies, dependencies and feature-timing inventory. Output report and training figures. Executed on 263,484 frozen training rows; figures and profiles saved.
-3. **Modify (5 hours):** whitelist available predictors; exclude IDs, target and future/ambiguous fields; define fold-local numeric/categorical pipelines and conservative features. Output feature contract and leakage tests. Requires schema/timing findings.
-4. **Model (6 hours):** baseline, logistic regression and tree-based model; modest group-aware CV inside training, separate validation, saved pipelines and frozen selection. Record ROC-AUC, average precision, probability losses and versions. Requires validated inputs.
-5. **Assess (4 hours):** open labeled assessment once after freeze; quantify performance, uncertainty, calibration and slices; decide practical limits. Resampling unit must match the observed data structure; define it before assessment opens.
-6. **Delivery (7 hours):** local scoring demonstration, report/model card, clean Colab evidence, actual external critiques/revisions, Medium draft/publication and video walkthrough. Public links are not claimed in advance.
+1. **Sample — complete.** Validated source files, fingerprinted them and froze 60/20/20 group-aware partitions. A feature-representation audit exposed cross-split duplicate groups in v1; the protocol was revised before fitting and the old artifacts preserved.
+2. **Explore — complete.** Re-executed training-only profiles, distributions, range screens, target relationships and synthetic-grain diagnostics on v2.
+3. **Modify — complete.** Froze the seven-feature whitelist and fold-local preprocessors; no exact approved-feature duplicates cross the revised partitions.
+4. **Model — complete.** Compared constant prior, logistic regression and histogram gradient boosting with 3-fold grouped CV; selected by validation ROC-AUC and froze the estimator before Assess.
+5. **Assess — complete.** Opened the assessment once; measured discrimination, probability errors, calibration, compound slices and paired group-bootstrap intervals.
+6. **Delivery — local artifact complete.** Streamlit UI and batch scorer implemented and tested locally. Public deployment, Colab, student checks, independent AI critique rounds, Medium publication and YouTube walkthrough remain outstanding.
 
-Planning estimate: 30 hours plus 15% buffer (4.5 hours), approximately 35 hours of student effort, excluding external access/publication delays. These are planning estimates, not measured agent runtime. Revise after seeing actual files.
+## Frozen design choices
 
-## Answerable sub-questions and data dependencies
+- **Unit/estimand:** one synthetic competition row; ranking similar-distribution rows, not verified real driver–race–lap sequences.
+- **Boundary:** end of supplied current lap, predict next-lap pit; explicit assumption, not verified telemetry timing.
+- **Features:** Compound, LapNumber, Stint, TyreLife, Position, RaceProgress, LapTime (s).
+- **Excluded:** ID and label; PitStop and ambiguous derived fields; Driver/Race/Year synthetic identity descriptors.
+- **Sampling:** five-fold shuffled `StratifiedGroupKFold`, seed 42; final feature-vector row hashes group exact duplicates.
+- **Modeling:** natural class prevalence; fold-local median imputation/scaling and categorical imputation/one-hot encoding; no primary-run rebalancing.
+- **Selection:** validation ROC-AUC; tie-break by average precision. The 0.5 display threshold is not tuned.
+- **Assessment:** one-time final evaluation; exact-feature-group paired bootstrap; no post-assessment model edits.
 
-- What is the actual schema and row grain? Header/ID inspection of official CSVs; verified locally in the source profiles.
-- Which observed fields exist at the prediction boundary? Source documentation plus direct value/relationship checks; unknown until acquisition.
-- How common are next-lap pits in training? Count validated training labels after split; measured at 19.898% in frozen training.
-- Do duplicate predictor vectors cross evaluation boundaries? Canonical group hash audit and saved manifest; zero complete-feature duplicate groups in the actual labeled source; algorithm also tested on synthetic fixtures.
-- Which model best ranks new synthetic rows? Fixed training CV and validation comparison; not started.
-- Are probabilities calibrated and useful? One untouched labeled assessment after selection; not started.
+## Remaining project dependencies
 
-## Risks and contingencies
-
-- Data access: resolved through user-provided official CSVs; fingerprints saved. For a new snapshot, use official authenticated download; do not bypass access controls or silently substitute another dataset.
-- Synthetic event dependence: unknown. Inspect identity/year/race semantics before fitting; narrow claims or add a separately specified group/temporal holdout if warranted.
-- Target-derived fields: material validity risk. Audit timing, exclude ambiguous fields until justified, and prohibit next-row/next-lap target reconstruction.
-- Class imbalance: unmeasured. Prefer informative metrics; compare weights within folds if needed; preserve natural assessment prevalence.
-- Runtime cost: unknown. Start with CPU baselines and small fixed search; training-only subsamples may support prototypes.
-- External critique and student verification: separate pending dependencies. Preserve real prompts, model identities, source versions, responses and revisions.
-
-## Out of scope
-
-Optimal pit strategy, real-time race control, causal tyre-performance effects, pit-stop duration and claims of current-season performance. Do not reuse the NBA CRISP-DM data/model for this distinct project.
+- Run and preserve two genuine Claude/GPT-5 critique and revision rounds for every methodology section. Templates are under `ai_critiques/`; no external model tool is connected in this workspace.
+- Student manually reviews code, split rationale, outputs, figure annotations and interpretations.
+- Upload the full project and needed data to Colab and run every notebook in a clean runtime; save evidence.
+- Verify licensing/competition redistribution constraints before putting data in a public repository.
+- Publish the Medium draft, record the walkthrough video, and add their real URLs.

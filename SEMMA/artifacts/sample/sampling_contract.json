@@ -7,7 +7,7 @@
   "protocol": {
     "seed": 42,
     "method": "StratifiedGroupKFold, five folds; fold 0 assessment, fold 1 validation, others train",
-    "group_key": "SHA256 of canonical observed feature vector, excluding id and target",
+    "group_key": "pandas vectorized 64-bit row hash of conservative modeling-feature vector; Compound,LapNumber,Stint,TyreLife,Position,RaceProgress,LapTime (s); pandas version pinned in contract",
     "approximate_fractions": {
       "train": 0.6,
       "validation": 0.2,
@@ -66,18 +66,18 @@
     "rows": 263484,
     "rate": 0.19898361949871718
   },
-  "duplicate_feature_groups": 0,
-  "conflicting_label_groups": 0,
+  "duplicate_feature_groups": 1757,
+  "conflicting_label_groups": 58,
   "versions": {
     "pandas": "3.1.1",
     "numpy": "2.5.4",
     "sklearn": "1.9.1"
   },
   "output_sha256": {
-    "artifacts/sample/partition_manifest.csv": "7180ce053e21ae815dd66d9aca5acb9fb4fb5abdf35749866ae4edf149232f86",
-    "data/processed/train.csv": "9f473509b012c92dd867e69141c33f3355396efc7225f72f5afbc63a42c45729",
-    "data/processed/validation.csv": "18e3ddb5acd42172581990a88ae676945283511ad2bee3995676be5f266f141b",
-    "data/processed/assessment.csv": "3bc8c69c0309c2a82e4833ba985b8507c481af4d8cb435d6e70db5aebff04cd0",
+    "artifacts/sample/partition_manifest.csv": "f618c195dc7d5fa2a5460c143f14d9f12a45f55e4fb7c1715256191e720a905f",
+    "data/processed/train.csv": "f57cf7a037d7695fc6254a421db14cdc1af8dce7576bd6ea2a9c9531e2ab6593",
+    "data/processed/validation.csv": "9eb1bf78006398101e41251823c782e5d16b9ad70f64b8da9842909fd073e5b5",
+    "data/processed/assessment.csv": "8bf1879c99cc4eda43ce3cf37a0a0cdcf3cbb47775be20f700a03159923b7357",
     "artifacts/sample/column_profiles.csv": "aef09074f420f4f723d5908a6760e0bca00046366fd0d975d7954de2d26ca6ef"
   },
   "official_kaggle_test": "Unlabeled scoring data; never an internal assessment set"

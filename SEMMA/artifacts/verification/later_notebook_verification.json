@@ -1,0 +1,28 @@
+{
+  "notebooks": [
+    {
+      "notebook": "notebooks\\03_modify.ipynb",
+      "executed_code_cells": 2,
+      "errors": 0
+    },
+    {
+      "notebook": "notebooks\\04_model.ipynb",
+      "executed_code_cells": 2,
+      "errors": 0
+    },
+    {
+      "notebook": "notebooks\\05_assess.ipynb",
+      "executed_code_cells": 2,
+      "errors": 0
+    },
+    {
+      "notebook": "notebooks\\06_scoring_demo.ipynb",
+      "executed_code_cells": 2,
+      "errors": 0
+    }
+  ],
+  "environment": "Fresh local Jupyter kernels; not Google Colab",
+  "timestamp_utc": "2026-11-10T03:12:59.215118+00:00",
+  "student_manual_verification": "pending",
+  "external_critic": "pending"
+}

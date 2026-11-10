@@ -1,0 +1,15 @@
+{
+  "rows_scanned": 439140,
+  "features": [
+    "Compound",
+    "LapNumber",
+    "Stint",
+    "TyreLife",
+    "Position",
+    "RaceProgress",
+    "LapTime (s)"
+  ],
+  "cross_partition_duplicate_groups": 0,
+  "within_partition_duplicate_groups": 1757,
+  "result": "PASS; no exact reduced-feature vectors cross partitions"
+}

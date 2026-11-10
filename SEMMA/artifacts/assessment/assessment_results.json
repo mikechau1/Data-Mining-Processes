@@ -1,0 +1,156 @@
+{
+  "assessment_rows": 87828,
+  "pit_rows": 17476,
+  "pit_rate": 0.19897982420184906,
+  "model": {
+    "roc_auc": 0.9076559227293126,
+    "average_precision": 0.6960010225659544,
+    "log_loss": 0.29707230234962523,
+    "brier": 0.09228279824299562,
+    "accuracy_at_0_5": 0.8689711709249898,
+    "precision_at_0_5": 0.6968857218263395,
+    "recall_at_0_5": 0.6043717097734035,
+    "f1_at_0_5": 0.6473400343221378,
+    "tn": 65758,
+    "fp": 4594,
+    "fn": 6914,
+    "tp": 10562
+  },
+  "constant_prior_baseline": {
+    "roc_auc": 0.5,
+    "average_precision": 0.19897982420184906,
+    "log_loss": 0.49898490309725513,
+    "brier": 0.1593868537768546,
+    "accuracy_at_0_5": 0.8010201757981509,
+    "precision_at_0_5": 0.0,
+    "recall_at_0_5": 0.0,
+    "f1_at_0_5": 0.0,
+    "tn": 70352,
+    "fp": 0,
+    "fn": 17476,
+    "tp": 0
+  },
+  "delta_model_minus_baseline": {
+    "roc_auc": 0.4076559227293126,
+    "average_precision": 0.49702119836410535,
+    "log_loss_improvement": 0.2019126007476299,
+    "brier_improvement": 0.06710405553385898
+  },
+  "bootstrap": {
+    "unit": "exact approved-feature groups; paired resampling",
+    "replicates_requested": 500,
+    "replicates_valid": 500,
+    "seed": 42,
+    "intervals_95_percent": {
+      "roc_auc": {
+        "lower_2_5": 0.9053596021040535,
+        "upper_97_5": 0.910016677884474
+      },
+      "average_precision": {
+        "lower_2_5": 0.688621400504275,
+        "upper_97_5": 0.7035569584865032
+      },
+      "log_loss": {
+        "lower_2_5": 0.2936155403386165,
+        "upper_97_5": 0.3003017902507563
+      },
+      "brier": {
+        "lower_2_5": 0.09103762870125416,
+        "upper_97_5": 0.0933780469526076
+      }
+    },
+    "limitation": "Only exact duplicate grouping is represented; unknown dependence induced by the synthetic generator is not modeled."
+  },
+  "calibration": {
+    "mean_absolute_decile_gap": 0.019276456169687334,
+    "quantile_bins": [
+      {
+        "mean_predicted": 0.010433679233264163,
+        "observed_rate": 0.004777070063694267
+      },
+      {
+        "mean_predicted": 0.021060444215340656,
+        "observed_rate": 0.009344729344729345
+      },
+      {
+        "mean_predicted": 0.027735429162716912,
+        "observed_rate": 0.013550444090184468
+      },
+      {
+        "mean_predicted": 0.03811826462157019,
+        "observed_rate": 0.02038260077431109
+      },
+      {
+        "mean_predicted": 0.04966321772219251,
+        "observed_rate": 0.0403051349197313
+      },
+      {
+        "mean_predicted": 0.0813731647261283,
+        "observed_rate": 0.06956620744620289
+      },
+      {
+        "mean_predicted": 0.16808441393995746,
+        "observed_rate": 0.1586199043498064
+      },
+      {
+        "mean_predicted": 0.34445935948226475,
+        "observed_rate": 0.33109415917112606
+      },
+      {
+        "mean_predicted": 0.535857982785465,
+        "observed_rate": 0.5798702038028009
+      },
+      {
+        "mean_predicted": 0.7068034000256965,
+        "observed_rate": 0.7622680177615849
+      }
+    ]
+  },
+  "compound_slices": [
+    {
+      "field": "Compound",
+      "level": "HARD",
+      "rows": 33885,
+      "pit_rate": 0.33038217500368894,
+      "roc_auc": 0.874912988252051,
+      "brier": 0.13551548708752975
+    },
+    {
+      "field": "Compound",
+      "level": "INTERMEDIATE",
+      "rows": 3545,
+      "pit_rate": 0.15007052186177716,
+      "roc_auc": 0.8879248819027323,
+      "brier": 0.08875631569836637
+    },
+    {
+      "field": "Compound",
+      "level": "MEDIUM",
+      "rows": 42428,
+      "pit_rate": 0.10127745828226643,
+      "roc_auc": 0.9082510480219438,
+      "brier": 0.05627247573001426
+    },
+    {
+      "field": "Compound",
+      "level": "SOFT",
+      "rows": 7702,
+      "pit_rate": 0.18813295247987535,
+      "roc_auc": 0.8729040702284849,
+      "brier": 0.10474762534070273
+    },
+    {
+      "field": "Compound",
+      "level": "WET",
+      "rows": 268,
+      "pit_rate": 0.011194029850746268,
+      "roc_auc": 0.7446540880503144,
+      "brier": 0.015430501220249334
+    }
+  ],
+  "interpretation": "This is a held-out result for synthetic competition rows under the frozen feature assumptions. It is not a real-race forecast, optimal strategy recommendation or causal estimate.",
+  "model_lock_sha256": "44bc634e1f97e8ac068893e7259b21b9454abbed813b11f575648d3afd02b4c4",
+  "model_sha256": "1f4c2f69eb03b5aedb1a327759d76bf5d938ad017ba21b0545753b87c0fa3e35",
+  "assessment_data_sha256": "8bf1879c99cc4eda43ce3cf37a0a0cdcf3cbb47775be20f700a03159923b7357",
+  "feature_contract_sha256": "a24501a2a121c9c43264da95d6bb64b3cea9e4ace475e89544c7c10875ae8849"
+}

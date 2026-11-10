@@ -1,0 +1,2 @@
+Compound,LapNumber,Stint,TyreLife,Position,RaceProgress,LapTime (s),p_pit_next_lap,prediction_at_0_5,warning
+MEDIUM,20,1,10,10,0.5,90.0,0.0072390901148573624,0,"Synthetic competition model; exploratory probability, not real-race strategy advice."

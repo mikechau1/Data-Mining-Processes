@@ -7,7 +7,7 @@
   "missing_values": 0,
   "all_numeric_predictors_finite": true,
   "categorical_cardinality": {
-    "Driver": 851,
+    "Driver": 849,
     "Compound": 5,
     "Race": 26,
     "Year": 4
@@ -27,18 +27,18 @@
     "stint_less_than_one": 0,
     "nonbinary_pitstop": 0
   },
-  "maximum_distinct_drivers_in_race_year": 774,
+  "maximum_distinct_drivers_in_race_year": 760,
   "repeated_driver_race_year_lap_groups": 0,
   "rows_in_repeated_grain_groups": 0,
   "strongest_absolute_numeric_correlations": {
-    "TyreLife": 0.27209308319922704,
-    "LapNumber": 0.2660061788216925,
-    "Stint": 0.19731455015169858,
-    "RaceProgress": 0.18432679921463588,
-    "Cumulative_Degradation": 0.16957296171029768
+    "TyreLife": 0.2725727140892589,
+    "LapNumber": 0.2662651919158022,
+    "Stint": 0.1986333194370975,
+    "RaceProgress": 0.1850097636662014,
+    "Cumulative_Degradation": 0.16978697047960023
   },
   "availability": "PitStop and ambiguous derived-field timing need explicit review; association is not proof of availability.",
   "scope": "Only frozen training rows opened. Validation, labeled assessment and competition scoring files are not loaded by this script.",
-  "training_sha256": "9f473509b012c92dd867e69141c33f3355396efc7225f72f5afbc63a42c45729",
-  "sampling_contract_sha256": "133c3a191f8e64d96e9822f2f3466f9d355f4ac9ca5319976870ce2dc4dfab79"
+  "training_sha256": "f57cf7a037d7695fc6254a421db14cdc1af8dce7576bd6ea2a9c9531e2ab6593",
+  "sampling_contract_sha256": "1195e6a8b4a03a05385b9454dcd26e0ab213cd12c4fee24cef49ab4048439765"
 }

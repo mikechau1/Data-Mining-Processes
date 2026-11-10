@@ -12,6 +12,10 @@ from sklearn.model_selection import StratifiedGroupKFold
 ROOT=Path(__file__).resolve().parents[1]
 TARGET='PitNextLap'
 SEED=42
+# Group on the final, conservative feature representation. Grouping on every
+# source column can let identical model inputs leak across partitions when an
+# excluded source field differs.
+GROUP_FEATURES=['Compound','LapNumber','Stint','TyreLife','Position','RaceProgress','LapTime (s)']
 
 
 def sha(path):
@@ -48,19 +52,10 @@ def validate_files(train, competition_test, submission):
 
 
 def feature_groups(frame, features):
-    groups=[]
-    for row in frame[features].itertuples(index=False,name=None):
-        values=[]
-        for value in row:
-            if pd.isna(value):
-                values.append(None)
-            elif isinstance(value,np.generic):
-                values.append(value.item())
-            else:
-                values.append(value)
-        canonical=json.dumps(values,ensure_ascii=False,allow_nan=False,separators=(',',':'))
-        groups.append(hashlib.sha256(canonical.encode('utf-8')).hexdigest())
-    return np.array(groups)
+    # pandas' vectorized row hash avoids a slow Python JSON serialization for
+    # 439k rows. The exact feature tuple remains the grouping unit; the hash is
+    # an efficient identifier under the pinned pandas runtime.
+    return pd.util.hash_pandas_object(frame[features],index=False,categorize=True).map(lambda v:f'{v:016x}').to_numpy()
 
 
 def make_partitions(train, features):
@@ -94,8 +89,16 @@ def run(root=ROOT):
     source_hashes={name:sha(raw/name) for name in names}
     out=root/'artifacts/sample'
     contract_path=out/'sampling_contract.json'
+    source_columns=list(pd.read_csv(raw/'train.csv',nrows=0).columns)
+    features=[c for c in source_columns if c not in ('id',TARGET)]
+    group_features=GROUP_FEATURES
+    if root.resolve()!=ROOT.resolve() and not set(group_features).issubset(set(features)):
+        # Isolated unit-test fixtures use a deliberately smaller schema.
+        group_features=features
+    group_key=('pandas vectorized 64-bit row hash of conservative modeling-feature vector; Compound,LapNumber,Stint,TyreLife,Position,RaceProgress,LapTime (s); pandas version pinned in contract'
+               if group_features==GROUP_FEATURES else 'pandas vectorized row hash of synthetic fixture feature vector')
     protocol=dict(seed=SEED,method='StratifiedGroupKFold, five folds; fold 0 assessment, fold 1 validation, others train',
-                  group_key='SHA256 of canonical observed feature vector, excluding id and target',
+                  group_key=group_key,
                   approximate_fractions=dict(train=0.6,validation=0.2,assessment=0.2),
                   target=TARGET,primary_estimand='Ranking independent synthetic competition rows from the same generation distribution',
                   prospective_real_race_claim=False)
@@ -113,7 +116,10 @@ def run(root=ROOT):
     competition_test=pd.read_csv(raw/'test.csv',dtype={'id':str})
     submission=pd.read_csv(raw/'sample_submission.csv',dtype={'id':str})
     features=validate_files(train,competition_test,submission)
-    partitions=make_partitions(train,features)
+    missing_group_features=set(group_features)-set(train.columns)
+    if missing_group_features:
+        raise ValueError('Missing frozen grouping features: '+', '.join(sorted(missing_group_features)))
+    partitions=make_partitions(train,group_features)
     out.mkdir(parents=True,exist_ok=True)
     processed=root/'data/processed'
     processed.mkdir(parents=True,exist_ok=True)
