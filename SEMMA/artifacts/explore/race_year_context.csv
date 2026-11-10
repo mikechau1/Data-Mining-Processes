@@ -1,105 +1,105 @@
 Year,Race,rows,unique_drivers
-2022,Abu Dhabi Grand Prix,34,17
-2022,Australian Grand Prix,3196,412
-2022,Austrian Grand Prix,2747,393
-2022,Azerbaijan Grand Prix,1549,262
-2022,Bahrain Grand Prix,2434,397
-2022,Belgian Grand Prix,1113,207
-2022,British Grand Prix,1542,266
-2022,Canadian Grand Prix,2977,403
-2022,Chinese Grand Prix,5,5
-2022,Dutch Grand Prix,3428,455
-2022,Emilia Romagna Grand Prix,2611,377
-2022,French Grand Prix,1882,237
-2022,Hungarian Grand Prix,3467,473
-2022,Italian Grand Prix,2500,345
-2022,Japanese Grand Prix,553,167
-2022,Las Vegas Grand Prix,27,15
-2022,Mexico City Grand Prix,3212,432
-2022,Miami Grand Prix,2634,421
-2022,Monaco Grand Prix,1944,315
-2022,Pre-Season Testing,3102,515
-2022,Qatar Grand Prix,54,22
-2022,Saudi Arabian Grand Prix,2675,441
-2022,Singapore Grand Prix,1189,169
-2022,Spanish Grand Prix,2810,445
-2022,São Paulo Grand Prix,17,12
-2022,United States Grand Prix,2119,387
-2023,Abu Dhabi Grand Prix,4646,744
-2023,Australian Grand Prix,3000,417
-2023,Austrian Grand Prix,3395,516
-2023,Azerbaijan Grand Prix,3052,476
-2023,Bahrain Grand Prix,4024,673
-2023,Belgian Grand Prix,1775,379
-2023,British Grand Prix,4570,550
-2023,Canadian Grand Prix,3667,555
-2023,Chinese Grand Prix,7,7
-2023,Dutch Grand Prix,3117,473
-2023,Emilia Romagna Grand Prix,17,14
-2023,French Grand Prix,3,3
-2023,Hungarian Grand Prix,3448,539
-2023,Italian Grand Prix,4121,712
-2023,Japanese Grand Prix,2559,485
-2023,Las Vegas Grand Prix,3137,598
-2023,Mexico City Grand Prix,4705,567
-2023,Miami Grand Prix,4190,774
-2023,Monaco Grand Prix,4490,515
-2023,Pre-Season Testing,4704,588
-2023,Qatar Grand Prix,2530,508
-2023,Saudi Arabian Grand Prix,3500,517
-2023,Singapore Grand Prix,3566,426
-2023,Spanish Grand Prix,3432,664
-2023,São Paulo Grand Prix,2291,375
-2023,United States Grand Prix,3806,585
-2024,Abu Dhabi Grand Prix,2803,365
-2024,Australian Grand Prix,3435,486
-2024,Austrian Grand Prix,4023,503
-2024,Azerbaijan Grand Prix,1550,253
-2024,Bahrain Grand Prix,3289,503
-2024,Belgian Grand Prix,1579,256
-2024,British Grand Prix,2341,287
-2024,Canadian Grand Prix,3161,346
-2024,Chinese Grand Prix,1960,289
-2024,Dutch Grand Prix,4247,466
-2024,Emilia Romagna Grand Prix,3881,487
-2024,French Grand Prix,22,13
-2024,Hungarian Grand Prix,3584,517
-2024,Italian Grand Prix,3109,438
-2024,Japanese Grand Prix,1695,319
-2024,Las Vegas Grand Prix,2848,459
-2024,Mexico City Grand Prix,3672,444
-2024,Miami Grand Prix,3725,516
-2024,Monaco Grand Prix,3580,447
-2024,Pre-Season Testing,3151,446
-2024,Qatar Grand Prix,3311,364
-2024,Saudi Arabian Grand Prix,2722,417
-2024,Singapore Grand Prix,3605,531
-2024,Spanish Grand Prix,3606,514
-2024,São Paulo Grand Prix,2470,279
-2024,United States Grand Prix,2882,340
-2025,Abu Dhabi Grand Prix,2334,325
-2025,Australian Grand Prix,1516,196
-2025,Austrian Grand Prix,2585,322
-2025,Azerbaijan Grand Prix,1141,180
-2025,Bahrain Grand Prix,2063,353
-2025,Belgian Grand Prix,930,212
-2025,British Grand Prix,783,167
-2025,Canadian Grand Prix,3062,397
-2025,Chinese Grand Prix,2378,354
-2025,Dutch Grand Prix,3811,502
-2025,Emilia Romagna Grand Prix,2768,375
-2025,French Grand Prix,7,4
-2025,Hungarian Grand Prix,3062,391
-2025,Italian Grand Prix,2196,282
-2025,Japanese Grand Prix,2959,486
-2025,Las Vegas Grand Prix,1549,261
-2025,Mexico City Grand Prix,2575,372
-2025,Miami Grand Prix,745,216
-2025,Monaco Grand Prix,2841,366
-2025,Pre-Season Testing,2532,348
-2025,Qatar Grand Prix,2380,389
-2025,Saudi Arabian Grand Prix,1901,321
-2025,Singapore Grand Prix,2950,373
-2025,Spanish Grand Prix,2330,334
-2025,São Paulo Grand Prix,2117,311
-2025,United States Grand Prix,2145,359
+2022,Abu Dhabi Grand Prix,33,18
+2022,Australian Grand Prix,3215,416
+2022,Austrian Grand Prix,2663,389
+2022,Azerbaijan Grand Prix,1553,253
+2022,Bahrain Grand Prix,2471,400
+2022,Belgian Grand Prix,1073,205
+2022,British Grand Prix,1501,266
+2022,Canadian Grand Prix,3013,407
+2022,Chinese Grand Prix,5,4
+2022,Dutch Grand Prix,3455,453
+2022,Emilia Romagna Grand Prix,2540,370
+2022,French Grand Prix,1907,238
+2022,Hungarian Grand Prix,3427,476
+2022,Italian Grand Prix,2504,346
+2022,Japanese Grand Prix,540,166
+2022,Las Vegas Grand Prix,21,13
+2022,Mexico City Grand Prix,3210,421
+2022,Miami Grand Prix,2605,403
+2022,Monaco Grand Prix,1992,322
+2022,Pre-Season Testing,3084,505
+2022,Qatar Grand Prix,53,22
+2022,Saudi Arabian Grand Prix,2657,438
+2022,Singapore Grand Prix,1193,161
+2022,Spanish Grand Prix,2866,449
+2022,São Paulo Grand Prix,25,15
+2022,United States Grand Prix,2063,377
+2023,Abu Dhabi Grand Prix,4703,745
+2023,Australian Grand Prix,2921,413
+2023,Austrian Grand Prix,3408,511
+2023,Azerbaijan Grand Prix,3075,464
+2023,Bahrain Grand Prix,4003,678
+2023,Belgian Grand Prix,1780,384
+2023,British Grand Prix,4546,545
+2023,Canadian Grand Prix,3609,551
+2023,Chinese Grand Prix,13,10
+2023,Dutch Grand Prix,3044,466
+2023,Emilia Romagna Grand Prix,14,11
+2023,French Grand Prix,2,2
+2023,Hungarian Grand Prix,3438,551
+2023,Italian Grand Prix,4034,709
+2023,Japanese Grand Prix,2584,492
+2023,Las Vegas Grand Prix,3125,610
+2023,Mexico City Grand Prix,4747,558
+2023,Miami Grand Prix,4187,760
+2023,Monaco Grand Prix,4500,515
+2023,Pre-Season Testing,4691,592
+2023,Qatar Grand Prix,2594,514
+2023,Saudi Arabian Grand Prix,3454,521
+2023,Singapore Grand Prix,3599,426
+2023,Spanish Grand Prix,3381,670
+2023,São Paulo Grand Prix,2343,369
+2023,United States Grand Prix,3789,586
+2024,Abu Dhabi Grand Prix,2806,361
+2024,Australian Grand Prix,3405,489
+2024,Austrian Grand Prix,3974,506
+2024,Azerbaijan Grand Prix,1572,250
+2024,Bahrain Grand Prix,3242,506
+2024,Belgian Grand Prix,1684,252
+2024,British Grand Prix,2344,284
+2024,Canadian Grand Prix,3134,351
+2024,Chinese Grand Prix,1898,292
+2024,Dutch Grand Prix,4293,469
+2024,Emilia Romagna Grand Prix,3909,494
+2024,French Grand Prix,19,10
+2024,Hungarian Grand Prix,3538,514
+2024,Italian Grand Prix,3164,437
+2024,Japanese Grand Prix,1677,331
+2024,Las Vegas Grand Prix,2785,459
+2024,Mexico City Grand Prix,3748,454
+2024,Miami Grand Prix,3718,512
+2024,Monaco Grand Prix,3634,448
+2024,Pre-Season Testing,3160,448
+2024,Qatar Grand Prix,3326,366
+2024,Saudi Arabian Grand Prix,2763,419
+2024,Singapore Grand Prix,3640,533
+2024,Spanish Grand Prix,3657,523
+2024,São Paulo Grand Prix,2409,277
+2024,United States Grand Prix,2798,339
+2025,Abu Dhabi Grand Prix,2349,325
+2025,Australian Grand Prix,1510,197
+2025,Austrian Grand Prix,2633,322
+2025,Azerbaijan Grand Prix,1132,183
+2025,Bahrain Grand Prix,2037,344
+2025,Belgian Grand Prix,954,207
+2025,British Grand Prix,826,175
+2025,Canadian Grand Prix,3026,407
+2025,Chinese Grand Prix,2457,359
+2025,Dutch Grand Prix,3820,505
+2025,Emilia Romagna Grand Prix,2825,378
+2025,French Grand Prix,4,2
+2025,Hungarian Grand Prix,3105,397
+2025,Italian Grand Prix,2169,277
+2025,Japanese Grand Prix,2956,467
+2025,Las Vegas Grand Prix,1556,257
+2025,Mexico City Grand Prix,2529,375
+2025,Miami Grand Prix,760,219
+2025,Monaco Grand Prix,2894,365
+2025,Pre-Season Testing,2509,346
+2025,Qatar Grand Prix,2312,387
+2025,Saudi Arabian Grand Prix,1965,319
+2025,Singapore Grand Prix,2971,374
+2025,Spanish Grand Prix,2361,340
+2025,São Paulo Grand Prix,2135,304
+2025,United States Grand Prix,2139,341

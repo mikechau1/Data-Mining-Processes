@@ -12,4 +12,9 @@ kaggle.json
 **/artifacts/phase06/requests.jsonl
 **/artifacts/runtime/kernel/
 **/publication/
+!SEMMA/publication/
+!SEMMA/publication/**
+**/artifacts/sample/partition_manifest.csv
+**/artifacts/model/validation_predictions.csv
+**/artifacts/assessment/assessment_predictions.csv
 .github-upload/

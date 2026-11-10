@@ -1,0 +1,46 @@
+{
+  "status": "frozen_before_modeling",
+  "target": "PitNextLap",
+  "prediction_boundary": "End of supplied current lap; predict pit on next lap (assumption, not verified live telemetry).",
+  "features": [
+    "Compound",
+    "LapNumber",
+    "Stint",
+    "TyreLife",
+    "Position",
+    "RaceProgress",
+    "LapTime (s)"
+  ],
+  "numeric_features": [
+    "LapNumber",
+    "Stint",
+    "TyreLife",
+    "Position",
+    "RaceProgress",
+    "LapTime (s)"
+  ],
+  "categorical_features": [
+    "Compound"
+  ],
+  "excluded": {
+    "id": "metadata; never a predictor",
+    "PitNextLap": "target",
+    "PitStop": "timing and meaning unresolved",
+    "LapTime_Delta": "derivation timing unresolved",
+    "Cumulative_Degradation": "derivation timing unresolved",
+    "Position_Change": "derivation timing unresolved",
+    "Driver/Race/Year": "synthetic identity/event semantics unresolved"
+  },
+  "transformations": "Median imputation and standard scaling for numeric features; most-frequent imputation and one-hot encoding with unknown-category handling for Compound; fitted within each training fold.",
+  "class_balance": "Natural prevalence retained; no resampling or class weights in primary experiment.",
+  "partition_rows": {
+    "train": 263484,
+    "validation": 87828,
+    "assessment": 87828
+  },
+  "reduced_feature_exact_duplicate_groups_within_partitions": 1757,
+  "reduced_feature_exact_duplicate_groups_cross_partitions": 0,
+  "sampling_contract_sha256": "1195e6a8b4a03a05385b9454dcd26e0ab213cd12c4fee24cef49ab4048439765",
+  "assessed_before_modeling": false,
+  "feature_semantics_note": "Supplied columns are synthetic competition fields; no claim of real race identity or real-time operational availability."
+}

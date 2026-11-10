@@ -1,0 +1,10 @@
+{
+  "timestamp_utc": "2026-11-10T03:15:06.621732+00:00",
+  "tool": "streamlit.testing.v1.AppTest",
+  "initial_exceptions": 0,
+  "post_submit_exceptions": 0,
+  "submitted_form": true,
+  "probability_displayed": "3.3%",
+  "browser_visual_review": "not performed",
+  "public_deployment": "not performed"
+}

@@ -1,17 +1,17 @@
 column,dtype,missing,distinct
 id,str,0,263484
-Driver,str,0,851
+Driver,str,0,849
 Compound,str,0,5
 Race,str,0,26
 Year,int64,0,4
 PitStop,int64,0,2
 LapNumber,int64,0,78
 Stint,int64,0,8
-TyreLife,float64,0,77
+TyreLife,float64,0,78
 Position,int64,0,20
-LapTime (s),float64,0,33298
-LapTime_Delta,float64,0,47092
-Cumulative_Degradation,float64,0,106754
-RaceProgress,float64,0,1682
+LapTime (s),float64,0,33295
+LapTime_Delta,float64,0,47086
+Cumulative_Degradation,float64,0,106593
+RaceProgress,float64,0,1657
 Position_Change,float64,0,37
 PitNextLap,float64,0,2

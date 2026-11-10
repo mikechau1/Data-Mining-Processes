@@ -1,0 +1,8 @@
+{
+  "timestamp_utc": "2026-11-10T02:57:59.294122+00:00",
+  "trigger": "Modify found 995 reduced-feature exact duplicate groups crossing the original v1 partitions.",
+  "action": "Regenerated deterministic partitions using StratifiedGroupKFold grouped on the frozen seven-feature representation before model fitting or assessment metrics.",
+  "old_contract_backup": "artifacts/sample/revisions/full_feature_grouping_v1",
+  "new_sampling_contract_sha256": "1195e6a8b4a03a05385b9454dcd26e0ab213cd12c4fee24cef49ab4048439765",
+  "assessment_metrics_opened": false
+}

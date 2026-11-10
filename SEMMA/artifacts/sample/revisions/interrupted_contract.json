@@ -1,0 +1,84 @@
+{
+  "source_sha256": {
+    "train.csv": "f004e79d4e63f4bad0afc3788d07938dc5dbc0bed73a51e7b65cbce52ccc4128",
+    "test.csv": "95b449a8af322ae3c88793f5aa1f17fcadfc6b492a9fc029772f02e0140c2ea7",
+    "sample_submission.csv": "1f0cc0c48cb5c15c41d777a9fbba24ee89e8813a65c2e372a8db83382d009018"
+  },
+  "protocol": {
+    "seed": 42,
+    "method": "StratifiedGroupKFold, five folds; fold 0 assessment, fold 1 validation, others train",
+    "group_key": "SHA256 of canonical conservative modeling-feature vector; Compound,LapNumber,Stint,TyreLife,Position,RaceProgress,LapTime (s)",
+    "approximate_fractions": {
+      "train": 0.6,
+      "validation": 0.2,
+      "assessment": 0.2
+    },
+    "target": "PitNextLap",
+    "primary_estimand": "Ranking independent synthetic competition rows from the same generation distribution",
+    "prospective_real_race_claim": false
+  },
+  "observed_file_rows": {
+    "train.csv": 439140,
+    "test.csv": 188165,
+    "sample_submission.csv": 188165
+  },
+  "columns": [
+    "id",
+    "Driver",
+    "Compound",
+    "Race",
+    "Year",
+    "PitStop",
+    "LapNumber",
+    "Stint",
+    "TyreLife",
+    "Position",
+    "LapTime (s)",
+    "LapTime_Delta",
+    "Cumulative_Degradation",
+    "RaceProgress",
+    "Position_Change",
+    "PitNextLap"
+  ],
+  "features_pending_availability_review": [
+    "Driver",
+    "Compound",
+    "Race",
+    "Year",
+    "PitStop",
+    "LapNumber",
+    "Stint",
+    "TyreLife",
+    "Position",
+    "LapTime (s)",
+    "LapTime_Delta",
+    "Cumulative_Degradation",
+    "RaceProgress",
+    "Position_Change"
+  ],
+  "partition_rows": {
+    "train": 263484,
+    "validation": 87828,
+    "assessment": 87828
+  },
+  "training_target": {
+    "positives": 52429,
+    "rows": 263484,
+    "rate": 0.19898361949871718
+  },
+  "duplicate_feature_groups": 1757,
+  "conflicting_label_groups": 58,
+  "versions": {
+    "pandas": "3.1.1",
+    "numpy": "2.5.4",
+    "sklearn": "1.9.1"
+  },
+  "output_sha256": {
+    "artifacts/sample/partition_manifest.csv": "64018926661d13e92e219b87ed0408d4b152b43faa9b0670805c6bcc17631cf5",
+    "data/processed/train.csv": "9876956aaceb7940a8b8fc511770f694a4ba54c7b239d43839fdd583e72bcd68",
+    "data/processed/validation.csv": "f0a296510575834e7dd3fded04ec75e6eafc71bf912a0408eff7af477b7dd96d",
+    "data/processed/assessment.csv": "8739694184c2b8280dbdd4d7c371dbbfad5c6732394c470b02bb5e4927247f99",
+    "artifacts/sample/column_profiles.csv": "aef09074f420f4f723d5908a6760e0bca00046366fd0d975d7954de2d26ca6ef"
+  },
+  "official_kaggle_test": "Unlabeled scoring data; never an internal assessment set"
+}

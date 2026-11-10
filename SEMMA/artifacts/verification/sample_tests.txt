@@ -1,3 +1,7 @@
+test_invalid_range_rejected (test_deployment.ScoringTests.test_invalid_range_rejected) ... ok
+test_missing_feature_rejected (test_deployment.ScoringTests.test_missing_feature_rejected) ... ok
+test_score_in_probability_range_and_reproducible (test_deployment.ScoringTests.test_score_in_probability_range_and_reproducible) ... ok
+test_unrecognized_compound_rejected (test_deployment.ScoringTests.test_unrecognized_compound_rejected) ... ok
 test_ids_and_labels_do_not_define_feature_groups (test_sample_data.SamplingTests.test_ids_and_labels_do_not_define_feature_groups) ... ok
 test_missing_files_fail_without_fabricating_outputs (test_sample_data.SamplingTests.test_missing_files_fail_without_fabricating_outputs) ... ok
 test_partitions_are_reproducible_complete_and_group_disjoint (test_sample_data.SamplingTests.test_partitions_are_reproducible_complete_and_group_disjoint) ... ok
@@ -5,6 +9,6 @@ test_reject_invalid_source_contracts (test_sample_data.SamplingTests.test_reject
 test_source_change_is_rejected_after_freeze (test_sample_data.SamplingTests.test_source_change_is_rejected_after_freeze) ... ok
 
 ----------------------------------------------------------------------
-Ran 5 tests in 0.132s
+Ran 9 tests in 0.625s
 
 OK

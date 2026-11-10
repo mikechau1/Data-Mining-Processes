@@ -1,0 +1,28 @@
+{
+  "status": "frozen_before_fit",
+  "primary_selection_metric": "validation ROC-AUC; tie-break by validation average precision",
+  "cv": "3-fold StratifiedGroupKFold on training only, shuffled seed 42, exact approved-feature groups kept together",
+  "candidates": {
+    "prior_baseline": {
+      "kind": "dummy_prior"
+    },
+    "logistic_regression": {
+      "kind": "logistic",
+      "C": 1.0,
+      "max_iter": 500
+    },
+    "hist_gradient_boosting": {
+      "kind": "hist_gradient_boosting",
+      "max_iter": 120,
+      "learning_rate": 0.08,
+      "max_leaf_nodes": 15,
+      "l2_regularization": 5.0
+    }
+  },
+  "preprocessing": "Median imputation + standardization for numeric; most-frequent imputation + one-hot encoding with ignore-unknown for Compound; all fitted inside each fold.",
+  "class_balance": "Natural prevalence; no resampling or weights.",
+  "threshold": "0.5 shown for descriptive classification metrics only; no operational threshold selected.",
+  "assessment_opened": false,
+  "sampling_contract_sha256": "1195e6a8b4a03a05385b9454dcd26e0ab213cd12c4fee24cef49ab4048439765",
+  "feature_contract_sha256": "a24501a2a121c9c43264da95d6bb64b3cea9e4ace475e89544c7c10875ae8849"
+}
