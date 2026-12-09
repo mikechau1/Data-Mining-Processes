@@ -4,9 +4,9 @@ Three separate CMPE255 sports data science projects demonstrate how different me
 
 | Methodology | Project and question | Dataset | Medium article | YouTube video |
 |---|---|---|---|---|
-| CRISP-DM | [NBA game winner prediction](CRISP-DM/README.md) · Estimate pregame home-win probabilities from prior game history. | [NBA Games](https://www.kaggle.com/datasets/nathanlauga/nba-games) | [Article draft](CRISP-DM/publication/medium_article.md) | Not published yet · [video script](CRISP-DM/publication/video_script.md) |
-| SEMMA | [F1 next-lap pit prediction](SEMMA/README.md) · Classify whether a row is labeled as a pit stop on the next lap. | [Kaggle Playground Series S6E5](https://www.kaggle.com/competitions/playground-series-s6e5/data) | [Article draft](SEMMA/publication/medium_article.md) | Not published yet · [video script](SEMMA/publication/video_script.md) |
-| KDD | [NBA player archetype discovery](KDD/README.md) · Discover broad statistical styles among historical player-seasons. | [NBA Players Stats Since 1950](https://www.kaggle.com/datasets/drgilermo/nba-players-stats) | [Article draft](KDD/publication/medium_article.md) | Not published yet · [video script](KDD/publication/video_script.md) |
+| CRISP-DM | [NBA game winner prediction](CRISP-DM/README.md) · Estimate pregame home-win probabilities from prior game history. | [NBA Games](https://www.kaggle.com/datasets/nathanlauga/nba-games) | [Article draft](CRISP-DM/publication/medium_article.md) | [video](CRISP-DM/publication/video_script.md) |
+| SEMMA | [F1 next-lap pit prediction](SEMMA/README.md) · Classify whether a row is labeled as a pit stop on the next lap. | [Kaggle Playground Series S6E5](https://www.kaggle.com/competitions/playground-series-s6e5/data) | [Article draft](SEMMA/publication/medium_article.md) | [video](SEMMA/publication/video_script.md) |
+| KDD | [NBA player archetype discovery](KDD/README.md) · Discover broad statistical styles among historical player-seasons. | [NBA Players Stats Since 1950](https://www.kaggle.com/datasets/drgilermo/nba-players-stats) | [Article draft](KDD/publication/medium_article.md) | [video](KDD/publication/video_script.md) |
 
 ## What each project demonstrates
 
